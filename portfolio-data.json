@@ -1,0 +1,706 @@
+{
+  "portfolioConfig": {
+    "startDateLabel": "· Từ 10/09/2026",
+    "totalHoldings": 14,
+    "pageSize": 8,
+    "totalPl": 3.25,
+    "dividendNet": 2.46,
+    "sp500BaseReturn": -8.45,
+    "sp500Anchor": 7066.17,
+    "spyAnchor": 705.29,
+    "spyWebullId": 913243251,
+    "liveMarketProvider": "tradingview",
+    "autoRefreshSeconds": 10,
+    "insightsAllLimit": 3,
+    "googleSheetCsvUrl": "",
+    "finnhubApiKey": ""
+  },
+  "holdings": [
+    {
+      "id": "AOS",
+      "locked": false,
+      "ticker": "AOS",
+      "displayName": "A. O. Smith Corporation",
+      "pl": 16.15,
+      "weight": 6.21,
+      "buyPrice": 55.34,
+      "anchorPl": 16.15,
+      "anchorWeight": 6.21,
+      "anchorPrice": 64.28,
+      "webullId": 913254956,
+      "color": "#8b5cf6",
+      "badgeBg": "#0f766e",
+      "badgeFg": "#ffffff",
+      "iconType": "aos"
+    },
+    {
+      "id": "CMS",
+      "locked": false,
+      "ticker": "CMS",
+      "displayName": "CMS Energy Corporation",
+      "pl": 0.01,
+      "weight": 5.46,
+      "buyPrice": 69.18,
+      "anchorPl": 0.01,
+      "anchorWeight": 5.46,
+      "anchorPrice": 69.19,
+      "webullId": 913255112,
+      "color": "#06b6d4",
+      "badgeBg": "#1d4ed8",
+      "badgeFg": "#ffffff",
+      "iconType": "cms"
+    },
+    {
+      "id": "VZ",
+      "locked": false,
+      "ticker": "VZ",
+      "displayName": "Verizon Communications",
+      "pl": 13.93,
+      "weight": 13.05,
+      "buyPrice": 42.07,
+      "anchorPl": 13.93,
+      "anchorWeight": 13.05,
+      "anchorPrice": 47.93,
+      "webullId": 913324525,
+      "color": "#3b82f6",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#e11d48",
+      "iconType": "vz"
+    },
+    {
+      "id": "O",
+      "locked": false,
+      "ticker": "O",
+      "displayName": "Realty Income",
+      "pl": -4.92,
+      "weight": 11.26,
+      "buyPrice": 61.83,
+      "anchorPl": -4.92,
+      "anchorWeight": 11.26,
+      "anchorPrice": 58.79,
+      "webullId": 913324022,
+      "color": "#f43f5e",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#dc2626",
+      "iconType": "o"
+    },
+    {
+      "id": "MSFT",
+      "locked": false,
+      "ticker": "MSFT",
+      "displayName": "Microsoft Corporation",
+      "pl": 17.98,
+      "weight": 7.86,
+      "buyPrice": 372.88,
+      "anchorPl": 17.98,
+      "anchorWeight": 7.86,
+      "anchorPrice": 439.91,
+      "webullId": 913323997,
+      "color": "#10b981",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#0f172a",
+      "iconType": "msft"
+    },
+    {
+      "id": "ORI",
+      "locked": false,
+      "ticker": "ORI",
+      "displayName": "Old Republic International",
+      "pl": -8.62,
+      "weight": 7.47,
+      "buyPrice": 41.43,
+      "anchorPl": -8.62,
+      "anchorWeight": 7.47,
+      "anchorPrice": 37.86,
+      "webullId": 913324067,
+      "color": "#0ea5e9",
+      "badgeBg": "#1e3a8a",
+      "badgeFg": "#ffffff",
+      "iconType": "ori"
+    },
+    {
+      "id": "SNA",
+      "locked": false,
+      "ticker": "SNA",
+      "displayName": "Snap-on Incorporated",
+      "pl": -9.14,
+      "weight": 7.25,
+      "buyPrice": 379.77,
+      "anchorPl": -9.14,
+      "anchorWeight": 7.25,
+      "anchorPrice": 345.05,
+      "webullId": 913324343,
+      "color": "#6366f1",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#dc2626",
+      "iconType": "sna"
+    },
+    {
+      "id": "ADP",
+      "locked": false,
+      "ticker": "ADP",
+      "displayName": "Automatic Data Processing",
+      "pl": 15.26,
+      "weight": 6.49,
+      "buyPrice": 270.09,
+      "anchorPl": 15.26,
+      "anchorWeight": 6.49,
+      "anchorPrice": 311.3,
+      "webullId": 913256184,
+      "color": "#ef4444",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#dc2626",
+      "iconType": "adp"
+    },
+    {
+      "id": "PG",
+      "locked": false,
+      "ticker": "PG",
+      "displayName": "Procter & Gamble",
+      "pl": 17.89,
+      "weight": 6.47,
+      "buyPrice": 146.8,
+      "anchorPl": 17.89,
+      "anchorWeight": 6.47,
+      "anchorPrice": 173.06,
+      "webullId": 913324123,
+      "color": "#2563eb",
+      "badgeBg": "#1d4ed8",
+      "badgeFg": "#ffffff",
+      "iconType": "pg"
+    },
+    {
+      "id": "PPG",
+      "locked": false,
+      "ticker": "PPG",
+      "displayName": "PPG Industries",
+      "pl": 13.26,
+      "weight": 6.47,
+      "buyPrice": 106.41,
+      "anchorPl": 13.26,
+      "anchorWeight": 6.47,
+      "anchorPrice": 120.52,
+      "webullId": 913324178,
+      "color": "#0284c7",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#0284c7",
+      "iconType": "ppg"
+    },
+    {
+      "id": "PEP",
+      "locked": false,
+      "ticker": "PEP",
+      "displayName": "PepsiCo",
+      "pl": -13.59,
+      "weight": 5.72,
+      "buyPrice": 155.04,
+      "anchorPl": -13.59,
+      "anchorWeight": 5.72,
+      "anchorPrice": 133.97,
+      "webullId": 913324114,
+      "color": "#a855f7",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#1d4ed8",
+      "iconType": "pep"
+    },
+    {
+      "id": "AEP",
+      "locked": false,
+      "ticker": "AEP",
+      "displayName": "American Electric Power",
+      "pl": -6.17,
+      "weight": 5.48,
+      "buyPrice": 129.14,
+      "anchorPl": -6.17,
+      "anchorWeight": 5.48,
+      "anchorPrice": 121.17,
+      "webullId": 913254915,
+      "color": "#f97316",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#dc2626",
+      "iconType": "aep"
+    },
+    {
+      "id": "CVX",
+      "locked": false,
+      "ticker": "CVX",
+      "displayName": "Chevron Corporation",
+      "pl": -0.2,
+      "weight": 5.3,
+      "buyPrice": 198.86,
+      "anchorPl": -0.2,
+      "anchorWeight": 5.3,
+      "anchorPrice": 198.47,
+      "webullId": 913255163,
+      "color": "#38bdf8",
+      "badgeBg": "#ffffff",
+      "badgeFg": "#0369a1",
+      "iconType": "cvx"
+    },
+    {
+      "id": "ATO",
+      "locked": false,
+      "ticker": "ATO",
+      "displayName": "Atmos Energy Corporation",
+      "pl": 1.57,
+      "weight": 5.51,
+      "buyPrice": 162,
+      "anchorPl": 1.57,
+      "anchorWeight": 5.51,
+      "anchorPrice": 164.54,
+      "webullId": 913254973,
+      "color": "#f472b6",
+      "badgeBg": "#0c4a6e",
+      "badgeFg": "#ffffff",
+      "iconType": "ato"
+    }
+  ],
+  "performanceSeries": {
+    "ALL": {
+      "since": "· Từ 10/09/2026",
+      "portfolioFinal": 3.25,
+      "spFinal": -8.45,
+      "dates": [
+        "10/9", "14/9", "22/9", "30/9", "7/10", "15/10", "24/10", "1/11",
+        "9/11", "18/11", "27/11", "5/12", "10/12", "14/12"
+      ],
+      "ticks": [0, 4, 8, 13],
+      "portfolio": [0, -1.4, -0.5, -2.3, -1.1, 1.4, 2.2, 3.6, 6.4, 4.1, 4.9, 6.9, 4.8, 3.25],
+      "sp500": [0, -1.5, -2.1, -0.6, 1.1, -0.7, -1.8, -2.6, -5.8, -4.3, -9.2, -6.1, -7.4, -8.45]
+    },
+    "1Y": {
+      "since": "· 1 năm gần nhất",
+      "portfolioFinal": 11.42,
+      "spFinal": 2.35,
+      "dates": ["12/25", "2/26", "4/26", "6/26", "8/26", "10/26", "14/12"],
+      "ticks": [0, 2, 4, 6],
+      "portfolio": [0, 2.1, 4.8, 4.1, 8.3, 10.6, 11.42],
+      "sp500": [0, 1.4, -1.6, 2.2, 5.9, 3.8, 2.35]
+    },
+    "6M": {
+      "since": "· 6 tháng gần nhất",
+      "portfolioFinal": 7.18,
+      "spFinal": -4.12,
+      "dates": ["6/26", "7/26", "8/26", "9/26", "10/26", "11/26", "14/12"],
+      "ticks": [0, 2, 4, 6],
+      "portfolio": [0, 1.5, 2.9, 2.4, 5.2, 7.6, 7.18],
+      "sp500": [0, 1.2, -0.9, -2.1, -0.8, -3.4, -4.12]
+    },
+    "3M": {
+      "since": "· 3 tháng gần nhất",
+      "portfolioFinal": 3.25,
+      "spFinal": -8.45,
+      "dates": ["10/9", "22/9", "7/10", "24/10", "9/11", "27/11", "14/12"],
+      "ticks": [0, 2, 4, 6],
+      "portfolio": [0, -0.5, -1.1, 2.2, 6.4, 4.9, 3.25],
+      "sp500": [0, -2.1, 1.1, -1.8, -5.8, -9.2, -8.45]
+    },
+    "1M": {
+      "since": "· 30 ngày gần nhất",
+      "portfolioFinal": -0.45,
+      "spFinal": -4.15,
+      "dates": ["14/11", "19/11", "24/11", "29/11", "4/12", "9/12", "14/12"],
+      "ticks": [0, 2, 4, 6],
+      "portfolio": [0, -0.7, 0.8, 1.6, 2.1, 0.7, -0.45],
+      "sp500": [0, 0.5, -3.2, -1.9, -2.5, -3.6, -4.15]
+    }
+  },
+  "strategyExamples": {
+    "dividend": ["VZ", "O", "PG", "PEP"],
+    "attack": ["MSFT", "ADP", "PPG", "SNA"],
+    "defense": ["PG", "PEP", "AEP", "CVX"]
+  },
+  "insights": [
+    {
+      "id": "tang-truong-co-tuc-thang-lam-phat",
+      "category": "Tư duy đầu tư",
+      "featured": true,
+      "date": "15/12/2026",
+      "readTime": "6 phút đọc",
+      "image": "assets/insight-1.jpg",
+      "title": "Tăng trưởng cổ tức là gì: Bí quyết thắng lạm phát dài hạn",
+      "summary": "Nghịch lý 7% đứng yên vs. 3% tăng đều 10%/năm, công thức DGR & YoC, mô phỏng 15 năm và bộ lọc 4 tiêu chí thực chiến trên thị trường chứng khoán Mỹ.",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "Nhiều nhà đầu tư mới dễ bị thu hút bởi cổ phiếu trả cổ tức 7%/năm ngay trước mắt. Nhưng nếu khoản chia tiền đó đứng yên suốt 10–15 năm, lạm phát sẽ âm thầm ăn mòn sức mua. Ngược lại, doanh nghiệp khởi điểm 3%/năm nhưng nâng đều cổ tức 10%/năm sẽ tạo ra cỗ máy dòng tiền vượt trội và chiến thắng lạm phát bền vững."
+        },
+        {
+          "type": "highlight",
+          "title": "Tóm tắt cốt lõi bài viết",
+          "items": [
+            "Bản chất: Tăng trưởng cổ tức (Dividend Growth) là tốc độ doanh nghiệp nâng tiền cổ tức trên mỗi cổ phiếu theo từng năm nhờ lợi nhuận thực và dòng tiền tự do mở rộng.",
+            "Lá chắn lạm phát: Cổ tức tĩnh 7%/năm mất gần 38% sức mua sau 15 năm (lạm phát 3,5%/năm), trong khi cổ tức tăng 8%–10%/năm tự động kéo thu nhập vượt trượt giá.",
+            "Thước đo cốt lõi: Theo dõi song song Dividend Growth Rate (CAGR 5–10 năm) và Yield on Cost (YoC) trên giá vốn mua ban đầu.",
+            "Điểm giao cắt 15 năm: Cổ phiếu 3% tăng 10%/năm vượt dòng tiền của cổ phiếu 7% đứng yên ngay tại Năm 10, và đạt sức mua cao hơn 62% ở Năm 15."
+          ]
+        },
+        {
+          "heading": "1. Nghịch lý 7% đứng yên và sức mạnh của Dividend Growth",
+          "paragraphs": [
+            "Theo định nghĩa của Ủy ban Chứng khoán & Giao dịch Hoa Kỳ (SEC), cổ tức là phần lợi nhuận doanh nghiệp phân phối lại cho cổ đông. Sai lầm phổ biến nhất là chỉ nhìn tỷ suất cổ tức hiện tại (cổ tức năm nay / thị giá) mà bỏ qua khả năng tự lớn lên của dòng tiền.",
+            "Nếu nắm cổ phiếu trả cố định 7%/năm, số tiền danh nghĩa không giảm nhưng với lạm phát 3,5%/năm, sức mua thực tế bị bào mòn gần 38% sau 15 năm. Nguy hiểm hơn, tỷ suất cao bất thường đôi khi là 'bẫy cổ tức' do giá cổ phiếu vừa lao dốc vì kinh doanh suy yếu — chỉ cần doanh nghiệp cắt giảm cổ tức, nhà đầu tư sẽ chịu thiệt hại kép ở cả dòng tiền lẫn vốn gốc.",
+            "Ngược lại, dữ liệu nhiều thập kỷ từ Hartford Funds và chỉ số S&P 500 Dividend Aristocrats (nhóm doanh nghiệp Mỹ nâng cổ tức liên tục tối thiểu 25 năm như Procter & Gamble - PG, PepsiCo - PEP) cho thấy nhóm tăng trưởng cổ tức đạt hiệu suất điều chỉnh rủi ro vượt trội và biến động thấp hơn thị trường chung."
+          ]
+        },
+        {
+          "heading": "2. Hai công thức dữ liệu bắt buộc phải nắm",
+          "text": "Để lọc doanh nghiệp bằng số liệu thay vì cảm tính, nhà đầu tư tích sản dài hạn sử dụng hai thước đo nền tảng:"
+        },
+        {
+          "type": "formula",
+          "title": "Công thức 1: Dividend Growth Rate — DGR (CAGR 5 năm & 10 năm)",
+          "formula": "DGR (CAGR) = (Cổ tức năm cuối / Cổ tức năm đầu)^(1 / n) - 1",
+          "note": "Trong đó n là số năm (so sánh cả 5 năm và 10 năm để tránh nhiễu). Ví dụ: cổ tức tăng từ $1.50 (2021) lên $2.415 (2026) -> CAGR 5 năm = 10%/năm. Nếu DGR 10 năm đạt 12% nhưng 5 năm gần đây tụt về 2%–3%, đó là tín hiệu cảnh báo động lực tăng trưởng đang chậm lại."
+        },
+        {
+          "type": "formula",
+          "title": "Công thức 2: Yield on Cost — YoC (Tỷ suất trên giá vốn gốc)",
+          "formula": "Yield on Cost (YoC) = (Cổ tức năm hiện tại / Giá vốn mua ban đầu) × 100%",
+          "note": "Đo dòng tiền hôm nay so với giá vốn bạn đã bỏ ra lúc mua. Mua cổ phiếu ở giá $50 với cổ tức $1.50 (3%), sau 10 năm cổ tức nâng lên $3.89 thì YoC của bạn đã đạt 7.78%/năm mà không cần bán đi cổ phiếu nào."
+        },
+        {
+          "heading": "3. Bảng mô phỏng 15 năm: Cổ phiếu tĩnh 7% vs. Tăng trưởng 3% (+10%/năm)",
+          "text": "Giả sử vốn minh họa $100,000, chưa tính tái đầu tư cổ tức (DRIP) và giả định lạm phát 3,5%/năm:"
+        },
+        {
+          "type": "table",
+          "headers": ["Năm", "A: 7% tĩnh", "A: Sức mua thực", "B: 3% tăng 10%", "B: YoC", "B: Sức mua thực"],
+          "rows": [
+            { "cells": ["Năm 1", "$7,000", "$7,000", "$3,000", "3.00%", "$3,000"] },
+            { "cells": ["Năm 3", "$7,000", "$6,535", "$3,630", "3.63%", "$3,389"] },
+            { "cells": ["Năm 5", "$7,000", "$6,100", "$4,392", "4.39%", "$3,828"] },
+            { "cells": ["Năm 8", "$7,000", "$5,502", "$5,846", "5.85%", "$4,595"] },
+            { "cells": ["Năm 10 (Giao cắt)", "$7,000", "$5,136", "$7,074", "7.07%", "$5,190"], "highlight": true },
+            { "cells": ["Năm 12", "$7,000", "$4,795", "$8,559", "8.56%", "$5,862"] },
+            { "cells": ["Năm 15", "$7,000", "$4,324", "$11,392", "11.39%", "$7,038"] }
+          ],
+          "caption": "Tại Năm 10, cổ phiếu B chính thức vượt dòng tiền hàng năm ($7,074 vs $7,000). Đến Năm 15, sức mua thực đạt $7,038 (cao hơn 62% so với $4,324 của cổ phiếu tĩnh), chưa kể giá cổ phiếu B cũng tăng trưởng song hành cùng lợi nhuận."
+        },
+        {
+          "heading": "4. Bộ lọc 4 tiêu chí chọn cổ phiếu tăng cổ tức thực chiến",
+          "text": "Tránh những doanh nghiệp vay nợ để trả thưởng ngắn hạn bằng 4 bộ lọc chặt chẽ trước khi giải ngân:"
+        },
+        {
+          "type": "highlight",
+          "title": "4 tiêu chí sàng lọc cổ phiếu tăng trưởng cổ tức bền vững",
+          "items": [
+            "1. Lịch sử nâng cổ tức tối thiểu 5–10 năm: Ưu tiên doanh nghiệp Mỹ duy trì chuỗi tăng 10–25+ năm xuyên qua các chu kỳ thắt chặt và suy thoái.",
+            "2. Payout Ratio ở vùng an toàn (35%–65%): Công ty giữ lại đủ lợi nhuận tái đầu tư thay vì vắt kiệt 95% lợi nhuận rồi buộc phải cắt cổ tức khi gặp biến cố.",
+            "3. Dòng tiền tự do (FCF) bao phủ 1,3 – 1,5 lần tổng cổ tức: Cổ tức trả bằng tiền thật từ vận hành chứ không phải con số kế toán trên giấy.",
+            "4. Nợ ròng / EBITDA dưới 2,5 lần & Quy tắc tổng 10–12%: Kết hợp (Tỷ suất cổ tức hiện tại + DGR 5 năm) >= 10%–12% để cân bằng giữa thu nhập hôm nay và tốc độ bật trong tương lai."
+          ]
+        },
+        {
+          "heading": "5. Cộng hưởng tái đầu tư (DRIP) & quản trị rủi ro trên thị trường Mỹ",
+          "paragraphs": [
+            "Khi dùng toàn bộ cổ tức nhận được để mua thêm chính cổ phiếu đó (tái đầu tư cổ tức - DRIP), hiệu ứng lãi kép hai tầng xuất hiện: vừa tăng số lượng cổ phiếu nắm giữ, vừa hưởng mức cổ tức tăng dần trên từng cổ phiếu ở các năm kế tiếp.",
+            "Khi thực chiến cổ phiếu Mỹ, luôn kiểm soát 4 biến số thực tế: (1) rà soát biên lợi nhuận & FCF hàng năm để phát hiện sớm đà chậm lại; (2) tránh mua đuổi ở vùng P/E quá đắt bằng giải ngân định kỳ (DCA); (3) tính mọi hiệu quả trên cổ tức ròng sau thuế khấu trừ 30% của Mỹ và biến động tỷ giá (đây cũng là lý do bảng Danh mục Live trên trang luôn hiển thị 'Cổ tức ròng/năm đã trừ 30% thuế'); và (4) giữ kỷ luật qua 3–5 năm đầu khi tỷ suất khởi điểm còn khiêm tốn."
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "6. Hỏi đáp nhanh về tăng trưởng cổ tức",
+          "items": [
+            {
+              "q": "Tốc độ tăng trưởng cổ tức bao nhiêu % mỗi năm là đạt chuẩn?",
+              "a": "Cần cao hơn lạm phát dài hạn tối thiểu 2–3 điểm %, phổ biến từ 7%–12%/năm. Với các mã tỷ suất khởi điểm cao hơn quanh 4%–5% (như nhóm viễn thông, REITs hoặc năng lượng), nhịp tăng 5%–7%/năm kèm dòng tiền tự do khỏe vẫn rất tối ưu."
+            },
+            {
+              "q": "Cổ tức bằng cổ phiếu có tính là tăng trưởng cổ tức không?",
+              "a": "Nên ưu tiên cổ tức tiền mặt vì chia bằng cổ phiếu thực chất là tách vốn hóa. Chỉ xem là tích cực khi sau chia tách doanh nghiệp vẫn giữ nguyên hoặc tiếp tục nâng mức tiền mặt trên mỗi cổ phiếu."
+            },
+            {
+              "q": "Nên tự chọn mã lẻ hay dùng ETF tăng trưởng cổ tức?",
+              "a": "Nếu chủ động theo dõi báo cáo quý/năm, danh mục tập trung 10–15 doanh nghiệp đầu ngành (như PG, PEP, ADP, VZ, O...) giúp tối ưu YoC rất cao. Nếu bận rộn, quỹ ETF tăng trưởng cổ tức Mỹ (như SCHD, VIG) giúp tự động loại mã yếu và phân tán rủi ro."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "title": "Lời kết từ Ngọc Tân",
+          "items": [
+            "Cổ phiếu trả cổ tức cao nhưng đứng yên giống việc hái vội quả ở mùa đầu mà quên dưỡng đất. Sở hữu những doanh nghiệp Mỹ nâng cổ tức đều đặn chính là nuôi bộ rễ khỏe để mùa sau luôn sai quả hơn mùa trước — giúp sức mua và sự bình an tài chính của bạn vượt xa lạm phát qua từng thập kỷ."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4-mua-cuoc-song-jim-rohn",
+      "category": "Tư duy đầu tư",
+      "date": "16/12/2026",
+      "readTime": "5 phút đọc",
+      "image": "assets/insight-2.jpg",
+      "title": "4 Mùa cuộc sống - Bài học từ Jim Rohn",
+      "summary": "Triết lý 4 mùa Xuân – Hạ – Thu – Đông của Jim Rohn dành cho người làm kinh doanh, sáng tạo nội dung và tích sản bền vững: biết mình đang ở mùa nào để hành động đúng lúc.",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "Triết gia kinh doanh Jim Rohn từng đúc kết một quy luật bất biến: 'Cuộc đời cũng giống như bốn mùa. Bạn không thể thay đổi các mùa, nhưng bạn hoàn toàn có thể thay đổi chính mình.' Trong kinh doanh, sáng tạo nội dung hay đầu tư tích sản dài hạn, hiểu rõ quy luật Xuân – Hạ – Thu – Đông sẽ quyết định việc bạn hụt hơi giữa chừng hay bứt phá bền vững."
+        },
+        {
+          "type": "highlight",
+          "title": "Tổng quan nhanh: 4 mùa của người làm kinh doanh thành công",
+          "items": [
+            "Mùa Xuân (Gieo trồng): Cơ hội chỉ đến với người có sự chuẩn bị trước về tư duy, kỹ năng và chiến lược.",
+            "Mùa Hạ (Bảo vệ): Khi đã gieo hạt, phải hành động quyết liệt và bền bỉ bảo vệ thành quả trước cạnh tranh.",
+            "Mùa Thu (Gặt hái & Đánh giá): Thu về kết quả xứng đáng và thẳng thắn đo lường điều gì hiệu quả, điều gì cần loại bỏ.",
+            "Mùa Đông (Giữ lửa & Tái thiết): Thị trường khắc nghiệt là lúc rèn nội lực, nâng cấp hệ thống và chuẩn bị cho mùa Xuân kế tiếp."
+          ]
+        },
+        {
+          "heading": "1. Mùa Xuân — Cơ hội chỉ đến với người sẵn sàng",
+          "paragraphs": [
+            "Xuân là mùa gieo hạt. Trong kinh doanh, mùa Xuân ngắn và không chờ đợi những người còn đang do dự. Doanh nhân bản lĩnh luôn dùng khoảng thời gian đầu chu kỳ để quan sát kỹ nhu cầu thị trường, học kỹ năng mới và gieo xuống những 'hạt giống' chiến lược đúng hướng. Nếu bạn bỏ qua mùa Xuân vì lười chuẩn bị, đến mùa Thu bạn sẽ không có gì để gặt.",
+            "Trong sáng tạo nội dung & xây dựng thương hiệu cá nhân: Đây là giai đoạn đào sâu tìm insight người xem, nghiên cứu hành vi khách hàng mục tiêu và dựng nền tảng tư duy nhất quán trước khi kỳ vọng độ phủ hay chuyển đổi."
+          ]
+        },
+        {
+          "heading": "2. Mùa Hạ — Bảo vệ những gì mình đang xây",
+          "paragraphs": [
+            "Sau khi hạt giống đã nảy mầm ở mùa Xuân, Jim Rohn nhắc rằng mùa Hạ chính là thời điểm chiến đấu với thách thức. Sâu bệnh, cỏ dại, đối thủ cạnh tranh, biến động thị trường và rủi ro vận hành luôn rình rập để phá hỏng thành quả non trẻ.",
+            "Người làm kinh doanh ở mùa Hạ không thể làm việc nửa vời mà phải giữ kỷ luật trên ba mặt trận: (1) hành động quyết liệt đúng kế hoạch, (2) kiên trì trước áp lực ngắn hạn, và (3) bảo vệ bằng được những gì mình đang triển khai. Với người làm nội dung, mùa Hạ là giai đoạn sản xuất đều đặn, chạy chiến dịch liên tục, đo phản ứng thực tế và sửa sai thật nhanh."
+          ]
+        },
+        {
+          "heading": "3. Mùa Thu — Gặt hái thành quả và đánh giá trung thực",
+          "paragraphs": [
+            "Thu là mùa thịnh vượng — bạn sẽ thu về trái ngọt nếu đã gieo đúng ở mùa Xuân và bảo vệ đủ bền bỉ trong mùa Hạ. Tuy nhiên, bài học đắt giá của Jim Rohn nằm ở tinh thần tỉnh táo: mùa Thu không chỉ để tận hưởng, mà còn là lúc nhìn lại một cách sòng phẳng xem mình đã làm tốt ở đâu và sai ở chỗ nào.",
+            "Trong kinh doanh, đó là bước kiểm toán doanh thu, giữ lại sản phẩm/kênh tạo giá trị thật và mạnh dạn cắt bỏ những đầu việc tiêu tốn nguồn lực vô ích. Trong sáng tạo nội dung, đó là lúc đối chiếu dữ liệu: phân tích bài viết hay video nào chạm đúng insight tạo chuyển đổi, nội dung nào lệch nhịp để tinh chỉnh ngay cho chu kỳ sau."
+          ]
+        },
+        {
+          "heading": "4. Mùa Đông — Kiên trì giữ lửa & nâng cấp nội lực",
+          "paragraphs": [
+            "Jim Rohn khẳng định mùa Đông luôn đến — dù bạn giỏi đến đâu, thị trường nào cũng có giai đoạn đi xuống: nhu cầu chững lại, doanh số sụt giảm, động lực cạn dần. Sự khác biệt nằm ở thái độ khi đối diện mùa Đông.",
+            "Người thiếu bản lĩnh sẽ than phiền hoặc bỏ cuộc ngay lúc khó nhất. Ngược lại, người thành công biến mùa Đông thành khoảng lặng vàng để: luyện nội lực, đọc thêm sách, củng cố chiến lược cốt lõi và nâng cấp quy trình. Trong sáng tạo nội dung, đó là lúc tạm lùi một nhịp để tái tạo năng lượng, học thêm kỹ năng mới và dựng lại hệ thống sắc bén hơn cho mùa Xuân tiếp theo."
+          ]
+        },
+        {
+          "heading": "5. Công thức 4 mùa dành cho người làm kinh doanh & đầu tư",
+          "text": "Đặt bảng trục hành động này bên bàn làm việc để luôn biết chính xác mình đang đứng ở giai đoạn nào:"
+        },
+        {
+          "type": "formula",
+          "title": "CÔNG THỨC 4 MÙA — TỪ TƯ DUY ĐẾN HÀNH ĐỘNG",
+          "formula": "Xuân: Chuẩn bị -> Chiến lược -> Insight\nHạ:   Hành động -> Bảo vệ -> Vượt chướng ngại\nThu:  Gặt hái -> Đo lường -> Tối ưu\nĐông: Tĩnh tại -> Nâng cấp -> Tái thiết",
+          "note": "Kỷ luật đi trọn đủ 4 mùa theo đúng thứ tự là bí quyết để tích lũy tài sản, doanh nghiệp và thương hiệu cá nhân tăng trưởng qua nhiều chu kỳ."
+        },
+        {
+          "type": "table",
+          "align": "left",
+          "headers": ["Mùa", "Trong kinh doanh", "Trong nội dung", "Trục hành động"],
+          "rows": [
+            { "cells": ["Mùa Xuân", "Quan sát thị trường, học kỹ năng, gieo chiến lược", "Tìm insight, nghiên cứu hành vi khách hàng", "Chuẩn bị → Chiến lược"] },
+            { "cells": ["Mùa Hạ", "Hành động quyết liệt, giữ vững hệ thống trước cạnh tranh", "Sản xuất liên tục, chạy chiến dịch, sửa sai nhanh", "Hành động → Bảo vệ"] },
+            { "cells": ["Mùa Thu", "Đo doanh thu, giữ việc hiệu quả, bỏ phần vô giá trị", "Phân tích bài chuyển đổi vs. bài chưa chạm insight", "Gặt → Đo lường → Tối ưu"], "highlight": true },
+            { "cells": ["Mùa Đông", "Giữ lửa, rèn nội lực, chuẩn bị chu kỳ mới", "Tái tạo năng lượng, học kỹ năng, xây lại hệ thống", "Tĩnh → Nâng cấp → Tái thiết"] }
+          ],
+          "caption": "Bảng đối chiếu thực chiến giúp người làm kinh doanh và nhà đầu tư tránh dùng chiến thuật mùa Hè khi thị trường đang ở mùa Đông."
+        },
+        {
+          "type": "highlight",
+          "title": "Lời kết: Hiểu mình đang ở mùa nào",
+          "items": [
+            "Thị trường chứng khoán Mỹ, công việc kinh doanh hay hành trình xây dựng nội dung đều vận hành theo chu kỳ tương tự bốn mùa tự nhiên.",
+            "Ai thấu hiểu bài học 4 mùa của Jim Rohn sẽ không dễ thất bại — bởi dù đang ở đỉnh cao mùa Thu hay giữa giá rét mùa Đông, họ luôn biết mình đang đứng ở đâu và cần làm gì tiếp theo để tiến lên."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi-so-dxy-la-gi",
+      "category": "Vĩ mô & Thị trường",
+      "featured": true,
+      "date": "16/12/2026",
+      "readTime": "7 phút đọc",
+      "image": "assets/insight-3.jpg",
+      "title": "Chỉ số DXY là gì: Cách đọc sức mạnh USD ảnh hưởng tỷ giá",
+      "summary": "Giải phẫu rổ 6 đồng tiền tính DXY, chuỗi truyền dẫn từ lãi suất Fed đến tỷ giá USD/VND, giá vàng, dòng vốn ngoại và bảng kịch bản quản trị danh mục.",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "Mỗi sáng mở điện thoại đọc bản tin tài chính, chắc hẳn bạn không ít lần bắt gặp những dòng tít như 'DXY bật tăng vượt mốc 105, áp lực tỷ giá quay trở lại' hay 'Đồng bạc xanh hạ nhiệt giúp giá vàng thế giới hồi phục'. Trên thực tế, đồng đô la Mỹ (USD) vẫn là đồng tiền thanh toán và dự trữ số một toàn cầu — khi đồng tiền gốc này mạnh lên hay yếu đi, mặt bằng định giá từ vàng, dầu thô, chứng khoán đến tỷ giá nội địa đều tự điều chỉnh theo."
+        },
+        {
+          "type": "highlight",
+          "title": "Điểm cốt lõi & Tổng quan nhanh",
+          "items": [
+            "Định nghĩa: Chỉ số DXY (U.S. Dollar Index) đo sức mạnh tương đối của đồng USD so với rổ 6 đồng tiền lớn trên thế giới, do sàn giao dịch liên lục địa ICE tính toán liên tục từ tháng 3/1973 (mốc gốc = 100 điểm).",
+            "Cấu trúc rổ tiền tệ: Đồng Euro (EUR) chiếm tới 57,6% trọng số, tiếp theo là Yên Nhật (13,6%), Bảng Anh (11,9%), Đô la Canada (9,1%), Krona Thụy Điển (4,2%) và Franc Thụy Sĩ (3,6%).",
+            "Động lực cốt lõi: Chịu chi phối trực tiếp bởi lãi suất điều hành của Fed, lợi suất trái phiếu Mỹ kỳ hạn 10 năm (US10Y) và tâm lý trú ẩn toàn cầu.",
+            "Tác động tại Việt Nam: DXY tăng mạnh hút dòng vốn quốc tế về đồng USD, gây áp lực trực tiếp lên tỷ giá USD/VND, kìm hãm giá vàng thế giới và tác động đến dòng vốn khối ngoại trên thị trường chứng khoán."
+          ]
+        },
+        {
+          "heading": "1. Chỉ số DXY là gì và vì sao nhà đầu tư Việt cần theo dõi mỗi tuần?",
+          "paragraphs": [
+            "DXY (viết tắt của U.S. Dollar Index) ra đời vào tháng 3/1973 ngay sau khi hệ thống bản vị vàng Bretton Woods chấm dứt và các đồng tiền lớn chuyển sang thả nổi tự do. Theo tiêu chuẩn của sàn giao dịch liên lục địa ICE (Intercontinental Exchange), mốc cơ sở năm 1973 được quy ước bằng đúng 100 điểm.",
+            "Nếu hôm nay bạn thấy DXY đứng ở mức 106, đồng đô la Mỹ đang mạnh hơn khoảng 6% so với rổ 6 đồng tiền đối tác tính từ thời điểm khởi tạo; ngược lại, nếu lùi về 94, đồng USD đang yếu hơn 6% so với mốc gốc.",
+            "Hãy tưởng tượng DXY giống như một chiếc nhiệt kế đo sức hút của dòng tiền toàn cầu. Với nhà đầu tư và chủ doanh nghiệp tại Việt Nam, theo dõi DXY không phải để lướt sóng ngoại tệ, mà để dự báo sớm áp lực tỷ giá USD/VND, chi phí nhập khẩu nguyên liệu và hướng dịch chuyển của dòng vốn ngoại."
+          ]
+        },
+        {
+          "heading": "2. Giải phẫu rổ 6 đồng tiền cấu thành thước đo sức mạnh đồng USD",
+          "paragraphs": [
+            "Rất nhiều người mới lầm tưởng 6 đồng tiền trong rổ DXY có tỷ trọng bằng nhau (~16,6%). Thực tế, ICE áp dụng công thức trung bình nhân với trọng số cố định — trong đó riêng đồng Euro đã chiếm tới 57,6%, và cộng cả khu vực châu Âu (EUR, GBP, SEK, CHF) lên tới hơn 77%.",
+            "Chính vì vậy, đôi khi kinh tế Mỹ không hề bứt phá mạnh hơn, nhưng chỉ cần kinh tế châu Âu suy yếu hoặc Ngân hàng Trung ương châu Âu (ECB) hạ lãi suất nhanh hơn Fed, đồng Euro lập tức giảm giá và kéo DXY vọt lên. Ngoài ra, rổ DXY không chứa đồng Nhân dân tệ (CNY) hay tiền tệ các nước mới nổi châu Á, nên khi đánh giá tỷ giá tại Việt Nam cần quan sát song song DXY cùng USD/CNY và lợi suất trái phiếu chính phủ Mỹ."
+          ]
+        },
+        {
+          "type": "image",
+          "src": "assets/insight-3-usd.png",
+          "alt": "Minh họa đồng Đô la Mỹ (USD) và cấu trúc rổ 6 đồng tiền tính chỉ số DXY",
+          "caption": "Minh họa đồng Đô la Mỹ ($) cùng tỷ trọng 6 đồng tiền chủ chốt trong rổ DXY và chuỗi truyền dẫn từ Fed đến tỷ giá, vàng và chứng khoán."
+        },
+        {
+          "type": "table",
+          "align": "left",
+          "headers": ["Đồng tiền thành phần", "Mã", "Trọng số", "Ý nghĩa thực tiễn khi theo dõi"],
+          "rows": [
+            { "cells": ["Đồng Euro (Khu vực châu Âu)", "EUR", "57,6%", "Chi phối hơn nửa chỉ số; quyết định lãi suất của ECB tác động cực mạnh."], "highlight": true },
+            { "cells": ["Đồng Yên Nhật", "JPY", "13,6%", "Nhạy cảm với chênh lệch lãi suất Mỹ – Nhật và dòng vốn Carry Trade."] },
+            { "cells": ["Bảng Anh", "GBP", "11,9%", "Phản ánh sức khỏe kinh tế Anh và chính sách của Ngân hàng Trung ương Anh."] },
+            { "cells": ["Đô la Canada", "CAD", "9,1%", "Gắn chặt với chu kỳ giá dầu thô và thương mại Bắc Mỹ."] },
+            { "cells": ["Krona Thụy Điển", "SEK", "4,2%", "Đại diện nhóm kinh tế mở Bắc Âu có độ nhạy cao với thương mại toàn cầu."] },
+            { "cells": ["Franc Thụy Sĩ", "CHF", "3,6%", "Đồng tiền trú ẩn truyền thống khi thị trường tài chính biến động mạnh."] }
+          ],
+          "caption": "Trọng số cố định của 6 đồng tiền trong rổ U.S. Dollar Index (DXY) theo chuẩn sàn giao dịch ICE."
+        },
+        {
+          "heading": "3. Cơ chế truyền dẫn từ Fed đến tỷ giá VND, giá vàng và chứng khoán",
+          "text": "Để không bị ngợp trước rừng tin tức vĩ mô, hãy nhớ chuỗi truyền dẫn 4 mắt xích: Chính sách Fed → Lợi suất trái phiếu Mỹ (US10Y) → Chỉ số DXY → Các lớp tài sản & tỷ giá nội địa."
+        },
+        {
+          "subheading": "3.1. Tác động trực tiếp lên tỷ giá USD/VND và lãi suất trong nước",
+          "paragraphs": [
+            "Khi Cục Dự trữ Liên bang Mỹ (Fed) giữ lãi suất ở mức cao để kiềm chế lạm phát, việc nắm giữ tài sản bằng đồng USD mang lại mức lợi suất hấp dẫn, kéo dòng vốn quốc tế chảy về Mỹ và đẩy DXY đi lên.",
+            "Lúc này chênh lệch lãi suất USD – VND thu hẹp hoặc âm, tạo sức ép lên tỷ giá USD/VND tại các ngân hàng thương mại. Nếu tỷ giá tiệm cận biên độ điều hành, Ngân hàng Nhà nước thường cân nhắc hút bớt thanh khoản dư thừa để ổn định ngoại hối, tác động gián tiếp lên mặt bằng lãi suất ngắn hạn."
+          ]
+        },
+        {
+          "subheading": "3.2. Mối quan hệ nghịch biến kinh điển với giá vàng thế giới (XAU/USD)",
+          "paragraphs": [
+            "Vàng thế giới được niêm yết bằng đồng USD. Khi đồng bạc xanh mạnh lên, nhà đầu tư cầm EUR hay JPY thấy giá vàng đắt đỏ hơn khi quy đổi, làm dịu lực cầu. Đồng thời, do vàng không trả lãi suất định kỳ, việc DXY tăng cùng lợi suất trái phiếu Mỹ cao làm tăng chi phí cơ hội nắm giữ vàng. Tuy nhiên, khi rủi ro địa chính trị leo thang nặng, cả USD lẫn vàng vẫn có thể cùng tăng nhờ nhu cầu trú ẩn kép."
+          ]
+        },
+        {
+          "subheading": "3.3. Tác động lên dòng vốn khối ngoại và thị trường chứng khoán",
+          "paragraphs": [
+            "Với các quỹ ngoại giải ngân vào thị trường mới nổi như Việt Nam, lợi nhuận cuối cùng được quy đổi về đồng USD: cổ phiếu tăng 10% nhưng nội tệ mất giá 5% thì hiệu suất thực theo USD chỉ còn khoảng 5%. Do đó khi DXY neo cao kéo dài, khối ngoại có xu hướng thu hẹp tỷ trọng; ngược lại, khi DXY hạ nhiệt bền vững, áp lực bán ròng thường dịu xuống rõ rệt, tạo không gian cho dòng tiền quay lại cổ phiếu."
+          ]
+        },
+        {
+          "heading": "4. Bảng kịch bản ứng xử danh mục khi DXY tăng nóng hoặc hạ nhiệt",
+          "text": "Khung đối chiếu thực chiến giúp nhà đầu tư chủ động rà soát danh mục theo từng vùng vận động của đồng USD:"
+        },
+        {
+          "type": "table",
+          "align": "left",
+          "headers": ["Trạng thái DXY", "Tín hiệu vĩ mô đi kèm", "Nhóm hưởng lợi / chịu áp lực", "Hướng quản trị danh mục"],
+          "rows": [
+            { "cells": ["Vùng cao (trên 105)", "Lãi suất Mỹ neo cao, US10Y căng thẳng, dòng tiền chuộng phòng thủ.", "Doanh nghiệp xuất khẩu thu USD hưởng lợi; doanh nghiệp vay nợ USD và nhập khẩu chịu áp lực.", "Giữ chặt quỹ dự phòng, ưu tiên doanh nghiệp ít nợ ngoại tệ, tránh đòn bẩy cao."], "highlight": true },
+            { "cells": ["Vùng cân bằng (100 – 105)", "Thị trường chờ dữ liệu lạm phát và định hướng mới từ các NHTW.", "Tài sản phân hóa theo nội tại từng doanh nghiệp thay vì chạy theo tỷ giá.", "Duy trì tỷ trọng mục tiêu, tích sản đều đặn vào cổ phiếu chất lượng có dòng tiền thật."] },
+            { "cells": ["Vùng hạ nhiệt (dưới 100)", "Fed nới lỏng chính sách hoặc kinh tế ngoài Mỹ hồi phục mạnh hơn kỳ vọng.", "Tỷ giá VND dễ thở hơn, vàng và thị trường mới nổi có dư địa hút vốn.", "Rà soát tái cân bằng khi tài sản tăng vượt tỷ trọng mục tiêu, bảo toàn thành quả."] }
+          ],
+          "caption": "Như cựu Bộ trưởng Tài chính Mỹ John Connally từng nói năm 1971: 'Đồng đô la là tiền tệ của chúng tôi, nhưng lại là bài toán của các bạn.'"
+        },
+        {
+          "heading": "5. Tâm lý học Maslow và 3 sai lầm khi nhìn chỉ số đồng bạc xanh",
+          "text": "Biến động tỷ giá dễ chạm vào tầng An toàn tài chính trong Tháp nhu cầu Maslow, khiến nhà đầu tư cá nhân dễ mắc 3 sai lầm sau:"
+        },
+        {
+          "type": "highlight",
+          "title": "3 sai lầm cần tránh khi theo dõi DXY & Tỷ giá",
+          "items": [
+            "Sai lầm 1 — Nhìn biến động từng giờ để đoán đỉnh đáy: DXY mang tính chu kỳ theo quý và theo năm. Lướt khung 15 phút để vội vã đổi ngoại tệ hoặc bán tháo cổ phiếu chỉ khiến bạn chịu thiệt chênh lệch mua bán.",
+            "Sai lầm 2 — Mặc định DXY tăng là vàng chắc chắn giảm mạnh: Mối quan hệ nghịch biến có thể tạm đứt gãy khi các ngân hàng trung ương đẩy mạnh mua ròng vàng dự trữ hoặc khi bất ổn địa chính trị bùng phát.",
+            "Sai lầm 3 — Bỏ qua lớp đệm tiền mặt nội địa: Dồn hết tiết kiệm vào tài sản rủi ro hay ngoại tệ không sinh lời rồi để trống quỹ dự phòng khẩn cấp khiến gia đình bị động khi cần chi tiêu gấp."
+          ]
+        },
+        {
+          "heading": "6. Quản trị biến số: Kết hợp DXY với dữ liệu vĩ mô để ra quyết định tỉnh táo",
+          "paragraphs": [
+            "Một chỉ số đơn lẻ không kể trọn vẹn bức tranh kinh tế. Mỗi tuần khi xem DXY, hãy đặt nó cạnh ba biến số bổ trợ: lợi suất trái phiếu Mỹ 10 năm (US10Y), lạm phát cốt lõi của Mỹ và cán cân thương mại / vốn FDI thực tế của Việt Nam. Nếu DXY tăng nhưng xuất siêu và FDI vào Việt Nam vẫn dồi dào, áp lực tỷ giá sẽ được hấp thụ êm hơn nhiều.",
+            "Mục tiêu của việc đọc hiểu DXY không phải để đoán đúng từng điểm số ngày mai, mà là giữ tâm thế điềm tĩnh, hiểu nguyên nhân thị trường rung lắc và tuân thủ kỷ luật phân bổ tài sản đã đặt ra."
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "7. Câu hỏi thường gặp về chỉ số DXY",
+          "items": [
+            {
+              "q": "Nắm rõ chỉ số DXY có giúp dự đoán chính xác giá vàng ngày mai không?",
+              "a": "Không thể dự đoán chính xác từng ngày. DXY chỉ là một trong các động lực chính bên cạnh lợi suất thực trái phiếu Mỹ, lực mua của ngân hàng trung ương và địa chính trị — phù hợp để nhận diện xu hướng trung hạn."
+            },
+            {
+              "q": "Tôi có thể xem biểu đồ DXY cập nhật miễn phí ở đâu?",
+              "a": "Bạn có thể tra trực tiếp mã DXY trên TradingView, Investing.com hoặc MarketWatch. Chỉ cần theo dõi khung tuần vào cuối tuần là đủ nắm xu hướng lớn cho danh mục dài hạn."
+            },
+            {
+              "q": "Tại sao DXY có lúc tăng rất mạnh nhưng tỷ giá USD/VND chỉ tăng nhẹ?",
+              "a": "Vì Việt Nam điều hành tỷ giá trung tâm linh hoạt kết hợp nguồn cung ngoại tệ thực từ xuất khẩu, kiều hối và FDI; đồng thời VND không nằm trong rổ 6 đồng tiền tính DXY nên luôn có độ trễ và biên độ kiểm soát riêng."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "title": "Lời kết từ Ngọc Tân",
+          "items": [
+            "Hiểu đúng cơ chế của đồng đô la Mỹ (USD) và chỉ số DXY giúp bạn nhìn xuyên qua câu chuyện dòng vốn đằng sau các bản tin sáng, giữ vững kỷ luật tích sản cổ phiếu Mỹ dài hạn thay vì bị cuốn theo nhiễu động ngắn hạn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipo-la-gi",
+      "category": "Phân tích doanh nghiệp",
+      "featured": true,
+      "date": "16/12/2026",
+      "readTime": "5 phút đọc",
+      "image": "assets/insight-4.jpg",
+      "imagePosition": "center bottom",
+      "title": "IPO là gì? Hiểu về IPO một cách đơn giản nhất",
+      "summary": "IPO (Initial Public Offering) là phát hành cổ phiếu lần đầu ra công chúng để niêm yết trên sàn chứng khoán — lợi ích, đánh đổi chi phí/quyền kiểm soát và 9 điều kiện IPO theo Luật Chứng khoán 2019.",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "IPO (Initial Public Offering) có nghĩa là phát hành lần đầu ra công chúng — hoạt động lần đầu một doanh nghiệp phát hành cổ phiếu và đưa lên sàn chứng khoán nhằm huy động vốn từ các nhà đầu tư. Sau khi hoàn tất IPO, doanh nghiệp chính thức trở thành công ty đại chúng."
+        },
+        {
+          "heading": "1. IPO là gì và mang lại lợi ích nào cho doanh nghiệp?",
+          "paragraphs": [
+            "Thuật ngữ IPO dùng để chỉ bước ngoặt doanh nghiệp chuyển từ công ty tư nhân sang công ty đại chúng, mở bán cổ phiếu công khai trên sàn giao dịch chứng khoán để thu hút nguồn vốn mới từ đông đảo nhà đầu tư.",
+            "Bên cạnh chức năng cốt lõi là huy động vốn mở rộng sản xuất kinh doanh, IPO còn tạo thanh khoản cho các cổ đông sáng lập, giúp các thương vụ sáp nhập và mua lại (M&A) diễn ra thuận lợi hơn bằng cổ phiếu, đồng thời nâng cao tính minh bạch thông qua cơ chế công bố thông tin định kỳ. Qua đó, doanh nghiệp khẳng định được nguồn lực, vị thế trên thị trường và đẩy mạnh xây dựng hình ảnh, thương hiệu trước công chúng."
+          ]
+        },
+        {
+          "heading": "2. Mặt trái và chi phí doanh nghiệp phải chấp nhận sau IPO",
+          "paragraphs": [
+            "Song song với lợi ích về vốn và thương hiệu, IPO cũng làm phân tán quyền sở hữu và tiềm ẩn nguy cơ làm giảm hoặc mất quyền kiểm soát công ty của các cổ đông sáng lập. Sau khi lên sàn, cơ cấu quyền sở hữu biến động liên tục theo từng phiên giao dịch cổ phiếu hàng ngày.",
+            "Ngoài ra, quy trình tiến hành IPO tương đối tốn kém và kéo dài — đặc biệt đối với các tập đoàn quy mô lớn thì chi phí phát hành càng cao. Khi đã là công ty đại chúng, doanh nghiệp bắt buộc phải tuân thủ chuẩn mực công bố thông tin, báo cáo định kỳ ra công chúng và chi trả nhiều khoản phí thường niên như: phí quản lý công ty đại chúng, phí lưu ký chứng khoán, chi phí chuẩn bị tài liệu nộp cơ quan quản lý nhà nước về chứng khoán và chi phí công bố thông tin định kỳ."
+          ]
+        },
+        {
+          "heading": "3. Điều kiện IPO tại Việt Nam (Khoản 1 Điều 15 Luật Chứng khoán 2019)",
+          "text": "Tại Việt Nam, theo quy định tại Khoản 1 Điều 15 Luật Chứng khoán 2019, một công ty cổ phần muốn chào bán cổ phiếu lần đầu ra công chúng phải đáp ứng đầy đủ 9 điều kiện dưới đây:"
+        },
+        {
+          "type": "highlight",
+          "title": "9 điều kiện pháp lý bắt buộc khi IPO tại Việt Nam",
+          "items": [
+            "Vốn điều lệ: Mức vốn điều lệ đã góp tại thời điểm đăng ký chào bán phải trên 30 tỷ đồng tính theo giá trị ghi trên sổ kế toán.",
+            "Kết quả kinh doanh: Hoạt động kinh doanh trong 2 năm liên tục liền trước năm đăng ký chào bán phải có lãi, đồng thời không có lỗ lũy kế tính đến năm đăng ký chào bán.",
+            "Phương án cụ thể: Phương án phát hành và phương án sử dụng vốn thu được từ đợt IPO phải được Đại hội đồng cổ đông thông qua.",
+            "Tỷ lệ cổ phiếu có quyền biểu quyết: Tối thiểu 15% số cổ phiếu có quyền biểu quyết phải được bán cho ít nhất 100 nhà đầu tư không phải cổ đông lớn (tối thiểu 10% nếu vốn điều lệ của tổ chức phát hành từ 1.000 tỷ đồng trở lên).",
+            "Cam kết của cổ đông lớn: Các cổ đông lớn trước thời điểm IPO phải cam kết cùng nhau nắm giữ ít nhất 20% vốn điều lệ của tổ chức phát hành trong tối thiểu 1 năm kể từ ngày kết thúc đợt chào bán.",
+            "Yêu cầu về pháp lý: Tổ chức phát hành không đang bị truy cứu trách nhiệm hình sự hoặc đã bị kết án về một trong các tội xâm phạm trật tự quản lý kinh tế mà chưa được xóa án tích.",
+            "Đơn vị cố vấn: Phải có công ty chứng khoán tư vấn hồ sơ đăng ký chào bán cổ phiếu (trừ trường hợp chính công ty chứng khoán thực hiện IPO).",
+            "Cam kết niêm yết: Doanh nghiệp phải cam kết và thực hiện niêm yết hoặc đăng ký giao dịch cổ phiếu trên hệ thống giao dịch chứng khoán sau khi kết thúc đợt chào bán (điều kiện cụ thể tùy từng sàn).",
+            "Tài khoản phong tỏa: Doanh nghiệp bắt buộc mở một tài khoản phong tỏa riêng để tiếp nhận tiền mua cổ phiếu của đợt chào bán."
+          ]
+        }
+      ]
+    }
+  ]
+}
