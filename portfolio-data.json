@@ -770,6 +770,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "trung-binh-gia-dca-la-gi",
+      "category": "Nhật ký tích sản",
+      "date": "21/12/2026",
+      "readTime": "6 phút đọc",
+      "image": "assets/insight-6.jpg",
+      "title": "Trung bình giá DCA là gì: Chiến lược tích sản không cần đoán đáy",
+      "summary": "Ví dụ số học 3 tháng cho thấy cách DCA tự động hạ giá vốn xuống 51.429 đ (lãi +16,7% khi giá mới về vạch xuất phát), so sánh Lump Sum vs. bẫy bình quân giá lỗ và nguyên tắc kỷ luật 2 lớp.",
+      "paragraphs": [
+        {
+          "type": "lead",
+          "text": "Một trong những nỗi khổ tâm lớn nhất của người mới bước vào thị trường tài chính là câu hỏi lặp đi lặp lại mỗi sáng: 'Hôm nay giá đã rẻ chưa? Hay chờ tuần sau giảm thêm rồi mới mua?' Kết quả quen thuộc của việc cố gắng đoán đáy lại rất trớ trêu: lúc giá tăng mạnh thì sợ lỡ tàu nên mua đuổi đúng đỉnh, còn lúc thị trường giảm sâu để bán giá hời thì lại hoảng loạn không dám xuống tiền. Đứng ngoài chờ 'đáy hoàn hảo' suốt 3 năm cuối cùng còn tốn kém hơn cả việc mua ngay từ đầu."
+        },
+        {
+          "type": "highlight",
+          "title": "Điểm cốt lõi cần nắm trong 30 giây",
+          "items": [
+            "Bản chất DCA: Bỏ ra một số tiền cố định theo lịch định kỳ (ví dụ ngày 5 hàng tháng) vào cùng một tài sản chất lượng, bất kể giá hôm đó đang tăng hay giảm.",
+            "Lợi thế toán học: Khi giá giảm, cùng số tiền đó tự động mua được nhiều đơn vị hơn; khi giá tăng, bạn mua ít đi — nhờ vậy giá vốn bình quân luôn thấp hơn giá trung bình cộng của thị trường.",
+            "Điều kiện sống còn: Chỉ DCA vào tài sản có nền tảng dài hạn đi lên (quỹ chỉ số rộng, doanh nghiệp cổ tức dòng tiền thật), tuyệt đối không DCA vào mã đầu cơ thua lỗ."
+          ]
+        },
+        {
+          "heading": "1. Trung bình giá DCA là gì và vì sao nó giải phóng cảm xúc?",
+          "paragraphs": [
+            "Trung bình giá DCA (Dollar-Cost Averaging) là chiến lược chia nhỏ dòng tiền đầu tư thành các khoản bằng nhau và mua đều đặn theo một lịch trình cố định (hàng tháng hoặc hàng quý) vào tài sản mục tiêu, không quan tâm đến biến động giá ngắn hạn trên bảng điện.",
+            "Để hình dung thật gần gũi, hãy nghĩ đến thói quen mua gạo ăn của một gia đình suốt cả năm. Tháng này gạo 20.000 đồng/kg, gia đình chi đúng 1 triệu đồng mua được 50 kg. Tháng sau vào mùa thu hoạch gạo giảm còn 16.000 đồng/kg, vẫn đúng 1 triệu đồng đó gia đình mua được tới 62,5 kg. Tháng tiếp theo gạo tăng lên 25.000 đồng/kg, gia đình vẫn chi 1 triệu và chỉ mua 40 kg.",
+            "Nhờ giữ cố định số tiền chi ra thay vì cố đoán xem tháng nào gạo rẻ nhất để ôm cả tấn, gia đình vừa không bị áp lực dự báo thời tiết, vừa tự động mua được nhiều hàng hơn đúng lúc giá rẻ và ít hàng hơn lúc giá đắt."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Chốt 1 câu dễ nhớ (Phép thử Feynman)",
+          "formula": "DCA = Chuyển từ 'đoán đúng thời điểm' sang 'giữ đều nhịp độ'",
+          "note": "Cố định ngày giải ngân hàng tháng ngay sau khi nhận lương để thời gian và kỷ luật làm việc thay cho cảm xúc trước bảng điện."
+        },
+        {
+          "heading": "2. Bảng mô phỏng 3 tháng: Cơ chế tự động hạ giá vốn khi thị trường rung lắc",
+          "text": "Giả sử bạn dành cố định 6 triệu đồng mỗi tháng để tích sản một quỹ chỉ số hoặc cổ phiếu doanh nghiệp đầu ngành trong 3 tháng liên tiếp khi giá biến động từ 60.000 VNĐ xuống 40.000 VNĐ rồi hồi phục lại 60.000 VNĐ:"
+        },
+        {
+          "type": "image",
+          "src": "assets/insight-6-dca.png",
+          "alt": "Minh họa mô phỏng Trung bình giá DCA trong 3 tháng với giá vốn giảm xuống 51.429 đ",
+          "caption": "Minh họa cơ chế Trung bình giá DCA 3 tháng: khi giá giảm về 40.000 đ ở Tháng 2, cùng 6 triệu đồng tự động gom được 150 đơn vị."
+        },
+        {
+          "type": "table",
+          "align": "left",
+          "headers": ["Kỳ giải ngân", "Số tiền bỏ ra", "Giá thị trường/đơn vị", "Số đơn vị mua được"],
+          "rows": [
+            { "cells": ["Tháng 1", "6.000.000 VNĐ", "60.000 VNĐ", "100 đơn vị"] },
+            { "cells": ["Tháng 2 (Thị trường giảm)", "6.000.000 VNĐ", "40.000 VNĐ", "150 đơn vị"] },
+            { "cells": ["Tháng 3 (Giá hồi về cũ)", "6.000.000 VNĐ", "60.000 VNĐ", "100 đơn vị"] },
+            { "cells": ["TỔNG CỘNG", "18.000.000 VNĐ", "Giá TB cộng: 53.333 VNĐ", "350 đơn vị (Giá vốn DCA: 51.429 đ)"], "highlight": true }
+          ],
+          "caption": "Cuối Tháng 3 giá mới quay về vạch xuất phát 60.000 VNĐ, nhưng người DCA đã nắm 350 đơn vị với giá vốn bình quân 51.429 VNĐ — giá trị đạt 21.000.000 VNĐ, lãi ngay +3.000.000 VNĐ (+16,7%)."
+        },
+        {
+          "heading": "3. So sánh DCA định kỳ với mua một cục (Lump Sum) và bẫy bình quân giá lỗ",
+          "paragraphs": [
+            "Nếu đang sẵn một khoản tiền lớn (ví dụ 300 triệu tiền thưởng hoặc bán tài sản), nên giải ngân một lần (Lump Sum) hay chia nhỏ DCA? Về mặt xác suất lịch sử dài hạn ở các thị trường tăng trưởng như S&P 500, giải ngân một lần thắng DCA khoảng 2/3 số lần vì tiền được hưởng hiệu ứng lãi kép sớm hơn. Tuy nhiên về quản trị tâm lý thực tế, chia nhỏ thành 6–12 kỳ giải ngân giúp bạn tránh cú sốc nếu vừa xuống hết tiền thì thị trường giảm 20%, từ đó ngủ ngon hơn và giữ trọn được vị thế dài hạn.",
+            "Đặc biệt lưu ý ranh giới sống còn với 'bình quân giá lỗ': rất nhiều người nhầm lẫn DCA với việc cố gồng mua thêm một cổ phiếu đầu cơ đang rơi tự do từ 50.000 xuống 10.000 để 'kéo giá vốn về bờ'. Đó không phải DCA — đó là hành vi tăng tỷ trọng vào một doanh nghiệp đang suy yếu. Khi tích sản cổ phiếu cổ tức, luôn kiểm tra tỷ lệ chi trả cổ tức (Payout Ratio) và theo dõi lợi suất trên giá vốn (Yield on Cost) qua từng năm."
+          ]
+        },
+        {
+          "heading": "4. 3 sai lầm làm hỏng chiến lược DCA & Nguyên tắc kỷ luật 2 lớp",
+          "text": "DCA rất đơn giản về lý thuyết nhưng hay bị phá vỡ khi thực hành vì 3 lỗi quen thuộc dưới đây:"
+        },
+        {
+          "type": "highlight",
+          "title": "3 sai lầm cần tránh & Nguyên tắc kỷ luật 2 lớp",
+          "items": [
+            "Sai lầm 1 — Ngừng mua đúng lúc thị trường giảm mạnh: Bấm tạm dừng khi tin tức đỏ rực sẽ làm mất đúng lợi thế cốt lõi nhất của DCA là gom được nhiều đơn vị ở vùng giá thấp.",
+            "Sai lầm 2 — Chọn sai tài sản nền tảng: DCA chỉ phát huy tác dụng với tài sản tăng trưởng dài hạn (như ETF chỉ số rộng hoặc doanh nghiệp đầu ngành trả cổ tức đều).",
+            "Sai lầm 3 — Dùng tiền cần gấp trong 6–12 tháng để DCA: Bị ép rút vốn đúng lúc thị trường điều chỉnh sẽ biến lỗ tạm thời thành lỗ thật.",
+            "Kỷ luật Lớp 1 (Khóa dòng tiền nhàn rỗi): Chỉ đưa vào lịch DCA khoản tiền chắc chắn không đụng tới tối thiểu 3–5 năm, sau khi đã có đủ quỹ dự phòng khẩn cấp.",
+            "Kỷ luật Lớp 2 (Soi nền tảng định kỳ): Thay vì nhìn bảng điện mỗi giờ, chỉ cần rà soát sức khỏe danh mục và vĩ mô mỗi quý 1 lần."
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "5. Câu hỏi thường gặp (Giải đáp nhanh)",
+          "items": [
+            {
+              "q": "Trung bình giá DCA có đảm bảo luôn có lãi không?",
+              "a": "Không. DCA giúp hạ giá vốn bình quân và loại bỏ cảm xúc mua đuổi bán tháo, nhưng hiệu quả phụ thuộc hoàn toàn vào chất lượng tài sản nền tảng. Nếu DCA vào doanh nghiệp làm ăn thua lỗ kéo dài, giá vốn dù giảm dần vẫn dẫn đến mất vốn."
+            },
+            {
+              "q": "Nên thực hiện DCA theo tuần hay theo tháng thì hiệu quả hơn?",
+              "a": "Với đa số người làm công ăn lương, DCA cố định 1 lần mỗi tháng ngay sau ngày nhận lương là tối ưu nhất vì khớp hoàn toàn với dòng tiền thu nhập, tiết kiệm phí giao dịch và dễ duy trì kỷ luật suốt nhiều năm."
+            },
+            {
+              "q": "DCA khác gì với việc trung bình giá xuống (bình quân giá lỗ) khi lướt sóng?",
+              "a": "DCA là kế hoạch mua định kỳ có kỷ luật vào tài sản chất lượng cao với số tiền cố định bất kể giá tăng hay giảm. Ngược lại, bình quân giá lỗ khi lướt sóng là hành vi đổ thêm tiền cảm tính để gỡ gạc ở một mã đầu cơ đang lao dốc."
+            },
+            {
+              "q": "Khi thị trường giảm sâu 20%–30%, người theo chiến lược DCA nên làm gì?",
+              "a": "Nếu tài sản nền tảng vẫn khỏe mạnh (quỹ chỉ số rộng hoặc doanh nghiệp đầu ngành có dòng tiền tự do dương), thị trường giảm sâu chính là giai đoạn giúp DCA phát huy sức mạnh lớn nhất vì cùng một số tiền cố định bạn tích lũy được nhiều đơn vị hơn."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
