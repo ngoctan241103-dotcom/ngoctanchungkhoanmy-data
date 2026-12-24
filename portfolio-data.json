@@ -985,6 +985,123 @@
           ]
         }
       ]
+    },
+    {
+      "id": "loi-suat-co-tuc-theo-gia-von-yoc",
+      "category": "Nhật ký tích sản",
+      "date": "24/12/2026",
+      "readTime": "7 phút đọc",
+      "image": "assets/insight-8.jpg",
+      "title": "Lợi suất cổ tức theo giá vốn (Yield on Cost) là gì: Bí mật dòng tiền tăng trưởng kép",
+      "summary": "Lợi suất cổ tức theo giá vốn (YoC) đo tỷ lệ cổ tức hiện tại trên giá vốn gốc — vì sao cổ phiếu tăng cổ tức 3,5%/năm vượt xa mã 7% đứng yên sau năm thứ 9, cùng 2 cạm bẫy tâm lý và bộ lọc 5 tiêu chí tích sản bền vững.",
+      "paragraphs": [
+        {
+          "type": "highlight",
+          "title": "Tóm tắt nhanh (Answer Capsule)",
+          "items": [
+            "Lợi suất cổ tức theo giá vốn (Yield on Cost — YoC) là tỷ lệ phần trăm giữa cổ tức hàng năm hiện tại bạn đang nhận chia cho giá vốn ban đầu khi bạn mua cổ phiếu.",
+            "Khác với tỷ suất cổ tức hiện tại luôn dao động theo thị giá, YoC phản ánh trực tiếp sức mạnh tăng trưởng dòng tiền thực tế trên từng đồng vốn gốc của nhà đầu tư tích sản dài hạn."
+          ]
+        },
+        {
+          "heading": "1. Hình dung đời thường: Căn nhà cho thuê mua cách đây 10 năm",
+          "paragraphs": [
+            "Nếu bạn từng nghe những nhà đầu tư kỳ cựu kể rằng họ đang nhận cổ tức tiền mặt 15% hay 20% mỗi năm từ một tập đoàn tiêu dùng thiết yếu lâu đời — trong khi trên bảng điện tử mã cổ phiếu đó chỉ hiển thị tỷ suất cổ tức khoảng 3% — có thể bạn sẽ nghĩ họ nói quá. Bí mật đằng sau sự chênh lệch tưởng như vô lý đó chính là lợi suất cổ tức theo giá vốn, hay còn gọi là Yield on Cost (YoC).",
+            "Để dễ hình dung nhất, hãy liên hệ với một căn nhà phố cho thuê quen thuộc. Giả sử 10 năm trước, bạn mua một căn nhà với giá vốn cố định là 3 tỷ đồng. Năm đầu tiên, tiền thuê nhà thu về 120 triệu đồng, tương ứng tỷ suất cho thuê ban đầu là 4%/năm — mức sinh lời nghe rất khiêm tốn. Nhưng nhờ khu vực ngày càng sầm uất, giá thuê tăng đều khoảng 8% mỗi năm. Đến năm thứ 10, tiền thuê hàng năm đã lên tới khoảng 259 triệu đồng, trong khi giá căn nhà trên thị trường tăng lên 6,5 tỷ đồng.",
+            "Lúc này xuất hiện hai con số hoàn toàn khác nhau. Với một người mua mới hôm nay ở mức giá 6,5 tỷ đồng, tỷ suất cho thuê hiện tại vẫn chỉ khoảng 4%/năm (259 triệu / 6,5 tỷ). Nhưng với bạn — người đã khóa cứng giá vốn 3 tỷ đồng từ 10 năm trước — dòng tiền 259 triệu đồng mỗi năm tương đương mức lợi suất trên giá vốn lên tới 8,6%/năm. Trong đầu tư cổ phiếu cổ tức theo chiến lược tích sản, chính hiệu ứng khóa chặt giá vốn này là động cơ tạo nên dòng tiền thụ động khổng lồ cho người kiên nhẫn."
+          ]
+        },
+        {
+          "heading": "2. Định nghĩa chuẩn tài chính và công thức tính Yield on Cost (YoC)",
+          "paragraphs": [
+            "Trong phân tích cổ phiếu tích sản, các nhà quản lý danh mục luôn tách bạch rạch ròi giữa hai chỉ số thường bị người mới nhầm lẫn:",
+            "Tỷ suất cổ tức hiện tại (Current Dividend Yield): Cổ tức hàng năm hiện tại / Thị giá cổ phiếu hôm nay × 100%. Chỉ số này trả lời câu hỏi: 'Nếu tôi bỏ tiền mua mới cổ phiếu này ngay hôm nay, năm đầu tiên tôi nhận được bao nhiêu phần trăm tiền mặt?'",
+            "Lợi suất cổ tức theo giá vốn (Yield on Cost — YoC): Cổ tức hàng năm hiện tại / Giá vốn bình quân bạn đã mua × 100%. Chỉ số này trả lời câu hỏi: 'Trên số vốn gốc tôi đã bỏ ra trước đây, cổ phiếu này hiện đang trả lại cho tôi bao nhiêu phần trăm dòng tiền mỗi năm?'",
+            "Khi doanh nghiệp có lợi thế cạnh tranh bền vững và tăng trưởng lợi nhuận đều đặn, hội đồng quản trị sẽ nâng mức chia cổ tức mỗi năm (Dividend Growth Rate). Khi tử số (cổ tức hàng năm) liên tục tăng lên còn mẫu số (giá vốn ban đầu) giữ nguyên, chỉ số YoC của bạn tự động leo thang theo hàm mũ — bất kể giá cổ phiếu trên sàn hôm nay tăng hay giảm trong ngắn hạn."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Phân biệt công thức Current Dividend Yield vs. Yield on Cost (YoC)",
+          "formula": "YoC (%) = (Cổ tức hàng năm hiện tại ÷ Giá vốn bình quân đã mua) × 100%",
+          "note": "Giá vốn ban đầu được neo cố định như tảng đá, trong khi cổ tức hàng năm liên tục mở rộng theo tăng trưởng lợi nhuận doanh nghiệp."
+        },
+        {
+          "heading": "3. Bảng so sánh: Cổ phiếu cổ tức 3,5% tăng trưởng vs. Cổ phiếu cổ tức 7% đứng yên",
+          "text": "Một trong những sai lầm đắt giá nhất của người mới tích sản là chỉ lọc các mã có tỷ suất cổ tức hiện tại thật cao để nhận tiền ngay, vô tình rơi vào bẫy tỷ suất cổ tức hoặc nắm giữ những doanh nghiệp đã hết động lực tăng trưởng. Bảng mô phỏng dưới đây đặt hai cổ phiếu giả định cùng giá mua ban đầu 100 USD lên bàn cân suốt 15 năm:"
+        },
+        {
+          "type": "image",
+          "src": "assets/insight-8-yoc.png",
+          "alt": "Minh họa cơ chế Yield on Cost qua ví dụ căn nhà 10 năm và điểm giao cắt cổ tức 15 năm",
+          "caption": "Minh họa cơ chế khóa giá vốn ban đầu: Mã A khởi điểm 3,5% tăng 10%/năm cắt qua Mã B từ Năm 9 và đạt 13,29% YoC tại Năm 15."
+        },
+        {
+          "type": "table",
+          "align": "left",
+          "headers": ["Mốc thời gian", "Mã A: Cổ tức đầu 3,5% · Tăng 10%/năm", "Mã B: Cổ tức đầu 7,0% · Tăng 1%/năm", "Nhận xét dòng tiền (Chưa tính tái đầu tư)"],
+          "rows": [
+            { "cells": ["Năm 1", "3,50 USD (YoC: 3,50%)", "7,00 USD (YoC: 7,00%)", "Mã B hấp dẫn hơn gấp đôi trong mắt người thiếu kiên nhẫn."] },
+            { "cells": ["Năm 5", "5,12 USD (YoC: 5,12%)", "7,28 USD (YoC: 7,28%)", "Khoảng cách thu hẹp rõ rệt; Mã A thường có giá cổ phiếu tăng mạnh theo lợi nhuận."] },
+            { "cells": ["Năm 9", "7,50 USD (YoC: 7,50%)", "7,58 USD (YoC: 7,58%)", "Điểm giao cắt dòng tiền: Mã A đuổi kịp hoàn toàn Mã B."] },
+            { "cells": ["Năm 12", "9,99 USD (YoC: 9,99%)", "7,81 USD (YoC: 7,81%)", "Mã A vượt xa gần 28% dòng tiền hàng năm và vẫn giữ đà tăng mạnh."] },
+            { "cells": ["Năm 15", "13,29 USD (YoC: 13,29%)", "8,05 USD (YoC: 8,05%)", "Mã A bỏ xa 65% về cổ tức năm, đồng thời bảo toàn sức mua vượt trội trước lạm phát."], "highlight": true }
+          ],
+          "caption": "Khi kích hoạt thêm cơ chế tái đầu tư cổ tức (DRIP) mỗi quý, số lượng cổ phiếu sở hữu tăng lên cộng hưởng với cổ tức trên mỗi cổ phiếu tăng lên sẽ tạo nên bánh đà tăng trưởng kép cho Yield on Cost."
+        },
+        {
+          "heading": "4. Hai cạm bẫy tâm lý chết người khi dùng Yield on Cost",
+          "text": "Dù YoC là thước đo tuyệt vời để củng cố tâm lý nắm giữ dài hạn, các nhà phân tích tài chính chuyên nghiệp luôn cảnh báo về hai cái bẫy nhận thức nếu bạn quá say mê chỉ số này:"
+        },
+        {
+          "type": "highlight",
+          "title": "Hai cạm bẫy cần tỉnh táo nhận diện",
+          "items": [
+            "Bẫy chi phí cơ hội (Opportunity Cost Blindness): Giả sử bạn mua cổ phiếu giá 20 USD, nay giá lên 100 USD và cổ tức là 2 USD/năm. YoC đạt 10% (rất đẹp), nhưng tỷ suất cổ tức hiện tại trên giá trị tài sản 100 USD thực tế chỉ là 2%. Khi cân nhắc giữ tiếp hay cơ cấu sang doanh nghiệp tốt hơn, luôn phải nhìn vào giá trị thị trường hiện tại và triển vọng tương lai chứ không giữ công ty suy thoái chỉ vì tiếc YoC quá khứ.",
+            "Bẫy bỏ qua chất lượng dòng tiền tự do (FCF): Doanh nghiệp có thể cố tăng cổ tức vài năm để giữ danh tiếng, nhưng nếu lợi nhuận và dòng tiền tự do (Free Cash Flow) sụt giảm khiến tỷ lệ chi trả vượt quá 70%–80% FCF, con số YoC ấn tượng đó có thể sụp đổ chỉ sau một thông báo cắt cổ tức."
+          ]
+        },
+        {
+          "heading": "5. Bộ lọc 5 tiêu chí nuôi Yield on Cost bền vững theo chiến lược tích sản",
+          "text": "Trong trụ cột cổ phiếu cổ tức của hệ thống Kiềng 3 Chân Tài Sản Thực Sinh Dòng Tiền, thay vì đuổi theo tỷ suất tức thời, bạn có thể áp dụng 5 bộ lọc định lượng sau để chọn doanh nghiệp có khả năng đưa YoC lên mức hai chữ số sau 10–15 năm:"
+        },
+        {
+          "type": "highlight",
+          "title": "5 tiêu chí định lượng chọn cổ phiếu nuôi YoC dài hạn",
+          "items": [
+            "Tỷ suất cổ tức khởi điểm hợp lý (2,5%–5%): Đủ tạo dòng tiền tái đầu tư ngay từ năm đầu mà không phải đánh đổi bằng rủi ro bẫy cổ tức.",
+            "Tốc độ tăng trưởng cổ tức 5 năm (5Y Dividend CAGR) từ 7%/năm trở lên: Bảo đảm dòng tiền hàng năm của bạn luôn tăng nhanh gấp đôi tốc độ lạm phát dài hạn.",
+            "Tỷ lệ chi trả trên dòng tiền tự do (FCF Payout Ratio) dưới 65%: Doanh nghiệp giữ lại đủ tiền để tái đầu tư mở rộng kinh doanh, nuôi dưỡng động cơ tăng trưởng cổ tức cho các năm sau.",
+            "Chuỗi lịch sử chi trả và tăng cổ tức liên tục tối thiểu 10 năm: Bằng chứng thực tế rằng mô hình kinh doanh đã vượt qua ít nhất một chu kỳ suy thoái kinh tế mà không cắt giảm tiền của cổ đông.",
+            "Bảng cân đối kế toán lành mạnh (Nợ ròng/EBITDA dưới 3x): Bảo vệ doanh nghiệp khỏi cú sốc lãi suất cao kéo dài."
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "6. Câu hỏi thường gặp (FAQ)",
+          "items": [
+            {
+              "q": "Yield on Cost có phản ánh tổng lợi nhuận đầu tư không?",
+              "a": "Không. YoC chỉ đo lường tỷ suất dòng tiền cổ tức tiền mặt trên giá vốn ban đầu. Tổng lợi nhuận (Total Return) của bạn bao gồm cả phần tăng giá vốn cổ phiếu (Capital Appreciation) cộng với toàn bộ cổ tức đã nhận và tái đầu tư."
+            },
+            {
+              "q": "Nếu tôi mua thêm cổ phiếu theo phương pháp trung bình giá (DCA) thì tính YoC thế nào?",
+              "a": "Khi bạn mua nhiều lần ở các mức giá khác nhau, mẫu số trong công thức YoC là giá vốn bình quân gia quyền (Tổng số tiền đã bỏ ra mua chia cho tổng số cổ phiếu đang nắm giữ). Khi giá cổ phiếu tăng theo thời gian và bạn mua thêm ở giá cao hơn, YoC bình quân sẽ tăng chậm hơn một chút so với lô đầu tiên, nhưng tổng số tiền cổ tức nhận về bằng tiền mặt sẽ lớn hơn nhiều."
+            },
+            {
+              "q": "Khi nào tôi nên xem xét bán một cổ phiếu dù YoC đang rất cao?",
+              "a": "Bạn nên đánh giá lại nếu doanh nghiệp đánh mất lợi thế cạnh tranh cốt lõi, doanh thu và dòng tiền tự do suy giảm nhiều quý liên tiếp, hoặc công ty chính thức cắt giảm cổ tức. Lúc đó, bảo toàn vốn gốc quan trọng hơn nhiều so với việc bám víu vào kỷ niệm giá vốn thấp năm xưa."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "title": "Tuyên bố minh bạch học thuật",
+          "items": [
+            "Bài viết chia sẻ phương pháp phân tích tài chính và ví dụ minh họa mang tính giáo dục, không phải khuyến nghị mua bán mã chứng khoán cụ thể và không cam kết lợi nhuận."
+          ]
+        }
+      ]
     }
   ]
 }
